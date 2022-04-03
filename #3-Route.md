@@ -1,5 +1,3 @@
-# Route
-
 Each module created already contains two route files `Module\Blog\routes\web.php` and `Module\Blog\routes\api.php`.
 
 ```php
