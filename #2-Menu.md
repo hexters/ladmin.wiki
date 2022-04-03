@@ -1,5 +1,3 @@
-# Menu 
-
 See the following example to create new menu.
 ```bash
 $ php artisan module:make-menu PostMenu --module=Blog
