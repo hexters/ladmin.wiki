@@ -10,7 +10,7 @@ You can directly access the admin page via the link below.
 ```
 http://localhost:8000/administrator/blog
 ```
-Open route `Modules/Blog/routes/web.php` file, protect route based on [Menu `gate`](https://github.com/hexters/ladmin/blob/master/doc/menu.md#gates- permission) so that it cannot be accessed directly without the permissions [`Role`](https://github.com/hexters/ladmin/blob/master/doc/menu.md#gate)
+Open route `Modules/Blog/routes/web.php` file, protect route based on [Menu `gate`](https://github.com/hexters/ladmin/wiki/Menu#gates--permission) so that it cannot be accessed directly without the permissions [`Role`](https://github.com/hexters/ladmin/wiki/Menu#gate)
 
 ## Module Namespace
 
@@ -66,13 +66,13 @@ Modules/
 ### Create Menu
 After the module is created, you need to create a menu and register it in the sidebar menu.
 
-To create a menu class, click the link beside to see how to register the menu . [Menu Documentation](https://github.com/hexters/ladmin/blob/master/doc/menu.md)
+To create a menu class, click the link beside to see how to register the menu . [Menu Documentation](https://github.com/hexters/ladmin/wiki/Menu)
 ```bash
 $ php artisan module:make-menu PostMenu --module=Blog
 ```
 
 ### Create DataTables
-Create a DataTables class, For more information Click the link beside. [DataTables Documentation](https://github.com/hexters/ladmin/blob/master/doc/datatables.md)
+Create a DataTables class, For more information Click the link beside. [DataTables Documentation](https://github.com/hexters/ladmin/wiki/DataTables)
 
 ```bash
 $ php artisan module:make-datatable PostDatatables --module=Blog
@@ -104,7 +104,7 @@ $ php artisan module:make-channel BlogChannel --module=Blog
 
 ### Create Command class
 
-For more information click the link beside. [Command Documentation](https://github.com/hexters/ladmin/blob/master/doc/command.md)
+For more information click the link beside. [Command Documentation](https://github.com/hexters/ladmin/wiki/Command)
 
 ```
 $ php artisan module:make-command BlogCommand --module=Blog
@@ -112,7 +112,7 @@ $ php artisan module:make-command BlogCommand --module=Blog
 
 ### Create component class
 
-For more information click the link beside. [Component Documentation](https://github.com/hexters/ladmin/blob/master/doc/component.md)
+For more information click the link beside. [Component Documentation](https://github.com/hexters/ladmin/wiki/Component-View)
 
 ```bash
 $ php artisan module:make-component BlogComponent --module=Blog
@@ -198,7 +198,7 @@ $ php artisan module:make-rule BlogRule --module=Blog
 $ php artisan module:make-scope BlogScope --module=Blog
 ```
 ### Create Searchable class
-For more information click the link beside. [Component Documentation](https://github.com/hexters/ladmin/blob/master/doc/global-search.md)
+For more information click the link beside. [Component Documentation](https://github.com/hexters/ladmin/wiki/Global-Search)
 ```bash
 $ php artisan module:make-search ArticleSearch --module=Blog
 ```
@@ -217,7 +217,7 @@ $ php artisan module:seed Blog
 ```
 ### Publish your module
 
-For more information click the link beside. [Component Documentation](https://github.com/hexters/ladmin/blob/master/doc/component.md)
+For more information click the link beside. [Publish Documentation](https://github.com/hexters/ladmin/wiki/Make-Money)
 ```bash
 $ php artisan ladmin:publish Blog
 ```
@@ -225,16 +225,16 @@ $ php artisan ladmin:publish Blog
 
 # Artisan Options
 
-Anda juga dapat menggunakan opsi opsi seperti yang ada pada laravel, misalnya.
+You can also use options like those in laravel, for example.
 
-Contoh opsi pada pembuatan model class
+Example of options on class model generation
 ```bash
 $ php artisan module:make-model Article -m --module=Blog
 ```
 
-Contoh opsi pada pembuatan controller class
+Example of options on controller class creation
 ```bash
 $ php artisan module:make-controller PostController --invokable --module=Blog
 ```
 
-Dan masih banyak lagi opsi-opsi yang lainnya.
+And there are many other options.
