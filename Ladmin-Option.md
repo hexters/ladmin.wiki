@@ -6,7 +6,7 @@ ladmin()->setOption('foo', 'bar');
 // Input String
 ```
 
-Bisa juga menyimpan data array
+Can also store array data
 
 ```php
 ladmin()->setOption('foo', ['bar' => 'baz']);
