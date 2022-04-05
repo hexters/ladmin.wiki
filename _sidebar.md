@@ -8,7 +8,7 @@
 - [**#6 Create Command**](https://github.com/hexters/ladmin/wiki/Command)
 - [**#7 Create Componenet**](https://github.com/hexters/ladmin/wiki/Component-View)
 - [**#8 Broadcast Notification**](https://github.com/hexters/ladmin/wiki/Notification)
-- [**#9 Global Search**](https://github.com/hexters/ladmin/wiki/Global-Search)
+- [**#9 Group Search**](https://github.com/hexters/ladmin/wiki/Group-Search)
 - [**#10 Compiling Assets (Laravel Mix)**](https://github.com/hexters/ladmin/wiki/Compiling-Assets-(Laravel-Mix))
 - [**#11 Ladmin Option**](https://github.com/hexters/ladmin/wiki/Ladmin-Option)
 - [**#12 Utility & Helpers**](https://github.com/hexters/ladmin/wiki/Utility-&-Helpers)
