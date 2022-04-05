@@ -241,7 +241,7 @@ use Modules\Blog\Datatables\ArticleDatatables;
 
 . . .
 
-Route::get(function() {
+Route::get('article-datatables-json', function() {
 
     return ArticleDatatables::renderData();
 
