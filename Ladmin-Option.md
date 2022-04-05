@@ -15,7 +15,7 @@ ladmin()->setOption('foo', ['bar' => 'baz']);
 
 ### Retrieve data
 ```php
-ladmin()->getOptoin('foo');
+ladmin()->getOptoin('foo', 'default value');
 // Output String | Array
 ```
 
