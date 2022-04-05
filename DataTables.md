@@ -78,7 +78,7 @@ And in your blade file, call datatable's component bellow.
 ```html
 <x-ladmin-data-tables :options="$options" :headers="$headers" />
 ```
-**Important** please do not remove this attribute `:options="$options"` and `:headers="$headers"`
+> **Important** please do not remove this attribute `:options="$options"` and `:headers="$headers"`
 
 # Send Data
 
