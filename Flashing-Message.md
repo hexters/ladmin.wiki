@@ -6,7 +6,7 @@ Flashing with multiple message
 ```php
 session()->flash('success', [
       'Invoice has been created!',
-      'Please make payment!',
+      'And please make payment!',
 ])
 ```
 ## Flashing Types
