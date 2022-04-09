@@ -121,6 +121,8 @@ public function handle()
 
 ```
 
+And the data can be called on a custom blade file.
+
 # Header & Data
 
 If you want to specify the data to display in the datatables, for example.
