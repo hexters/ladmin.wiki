@@ -16,5 +16,5 @@
 - [**#14 Utility & Helpers**](https://github.com/hexters/ladmin/wiki/Utility-&-Helpers)
 - [**#15 Vendor Publish**](https://github.com/hexters/ladmin/wiki/Vendor-Publish)
 - [**#16 Custom Style**](https://github.com/hexters/ladmin/wiki/Custom-Style)
-- [**#17 Sample Template**](https://github.com/hexters/ladmin/wiki/Ladmin-Template)
+- [**#17 Ladmin Awesome**](https://github.com/hexters/ladmin-awesome)
 - [**#18 Make Money**](https://github.com/hexters/ladmin/wiki/Make-Money)
