@@ -161,7 +161,7 @@ use Modules\Blog\Models\Article;
 
 . . .
 
-(new Article)->searchInport()
+(new Article)->searchImport()
 ```
 
 # Flush Data Search
