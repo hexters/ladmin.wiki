@@ -1,4 +1,6 @@
-Each module created already contains two route files `Module\Blog\routes\web.php` and `Module\Blog\routes\api.php`.
+Each module created already contains two route files `Module\Blog\routes\web.php`
+
+All routes will be converted into a **ladmin** module must be registered in the route helper `ladmin()->route( Closure )` so that the module can be accessed.
 
 ```php
 
@@ -38,5 +40,3 @@ Route::group(['prefix' => 'blog', 'as' => 'blog.'], function () {
 });
 
 ```
-
-All routes will be converted into a **ladmin** module must be registered in the route helper `ladmin()->route( Closure )` so that the module can be accessed.
