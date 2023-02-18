@@ -1,6 +1,6 @@
 See an example below to create a new datatable.
 ```bash
-$ php artisan module:make-datatable ArticleDatatables --module=Blog
+php artisan module:make-datatable ArticleDatatables --module=Blog
 ```
 
 **Ladmin Pakcage** use [Laravel DataTables](https://yajrabox.com/docs/laravel-datatables/master) package from [**Yajra**](https://yajrabox.com/) for further information [click here &rarr;](https://yajrabox.com/docs/laravel-datatables/master)
@@ -61,7 +61,7 @@ public function index()
 
 Woala... And the result will be shown here
 
-![List of Article](https://github.com/hexters/assets/blob/main/ladmin/v2/captures/list-of-article.png?raw=true)
+![List of Article](https://raw.githubusercontent.com/hexters/assets/main/ladmin/v3/captures/list-0f-article.png)
 
 # Custom View
 
@@ -176,7 +176,7 @@ You can add a button or anything to the right of the page's title, see example b
 public function button()
 {
     return Blade::render(
-        '<a href="' . route('ladmin.article.create') . '" class="btn btn-primary">+ Add New</a>'
+        '<a href="' . route('ladmin.blog.article.create') . '" class="btn btn-primary">+ Add New</a>'
     );
 }
 
@@ -204,7 +204,7 @@ public function button()
 
 And the result will be shown here.
 
-![Datatable Button](https://github.com/hexters/assets/blob/main/ladmin/v2/captures/datatable-button.png?raw=true)
+![Datatable Button](https://raw.githubusercontent.com/hexters/assets/main/ladmin/v3/captures/article-button-create.png)
 
 # Multiple DataTables
 

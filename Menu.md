@@ -1,6 +1,6 @@
 See the following example to create new menu.
 ```bash
-$ php artisan module:make-menu PostMenu --module=Blog
+php artisan module:make-menu PostMenu --module=Blog
 ```
 
 If it was created successfully then a new component's file will be saved as `Modules/Blog/Menus/PostMenu.php` then add the menu that was created to `Sidebar` class in `App/Menu/Sidebar.php`
@@ -28,13 +28,10 @@ To create a submenu you just need to create a menu class as above, and register 
 
 For example, we will create a submenu on the menu class `Modules\Blog\Menus\PostMenu`, create a menu class first.
 
-Create article submenu
-```bash
-$ php artisan module:make-menu ArticleMenu --module=Blog
 ```
 Creare comment submenu
 ```bash
-$ php artisan module:make-menu CommentMenu --module=Blog
+php artisan module:make-menu CommentMenu --module=Blog
 ```
 
 Register in the `Modules\Blog\Menus\PostMenu` class, see the example below.
@@ -48,7 +45,7 @@ use Hexters\Ladmin\Menus\Gate;
 use Hexters\Ladmin\Supports\BaseMenu;
 
 use Modules\Blog\Menus\CommentMenu;
-use Modules\Blog\Menus\ArticleMenu;
+use Modules\Blog\Menus\Article;
 
 class PostMenu extends BaseMenu
 {
@@ -77,9 +74,9 @@ class PostMenu extends BaseMenu
     protected function submenus()
     {
         return [
-            ArticleMenu::class, #<-- tambahkan menu di sini
+            Article::class, #<-- add Menus class here
 
-            CommentMenu::class, #<-- tambahkan menu di sini
+            CommentMenu::class, #<-- add Menus class here
         ];
     }
 
@@ -99,11 +96,11 @@ We recommend you to not use icons for submenus.
 
 Assign permission at role `Super Admin` before that
 
-![Assing](https://github.com/hexters/assets/blob/main/ladmin/v2/captures/assign-submenu-permission.png?raw=true)
+![Assing](https://raw.githubusercontent.com/hexters/assets/main/ladmin/v3/captures/menu-permission.png)
 
 Result after assign permission
 
-![Submenu](https://github.com/hexters/assets/blob/main/ladmin/v2/captures/submenu.png?raw=true)
+![Submenu](https://raw.githubusercontent.com/hexters/assets/main/ladmin/v3/captures/sub-menus.png)
 
 # Route Menu & Link Url
 
@@ -294,7 +291,7 @@ Call the javascript function below.
 Ladmin.addMenuBadge('menu-account', 4)
 ```
 
-![Menu Badge](https://github.com/hexters/assets/blob/main/ladmin/v2/captures/menu-badge.png?raw=true)
+![Menu Badge](https://raw.githubusercontent.com/hexters/assets/main/ladmin/v3/captures/badge.png)
 
 # Menu Divider
 
@@ -302,7 +299,7 @@ You can give a separator on the sidebar menu by implementing the `\Hexters\Ladmi
 
 ### Divider Line
 
-![Line Divider](https://github.com/hexters/assets/blob/main/ladmin/v2/captures/divider-line.png?raw=true)
+![Line Divider](https://raw.githubusercontent.com/hexters/assets/main/ladmin/v3/captures/divider-line.png)
 
 To create a border in the form of a line, you just simply make the name `null` or empty.
 
@@ -333,7 +330,7 @@ class BlogDivider extends BaseMenu implements MenuDivider
 
 ## Divider With Title
 
-![Title Divider](https://github.com/hexters/assets/blob/main/ladmin/v2/captures/divider-text.png?raw=true)
+![Title Divider](https://raw.githubusercontent.com/hexters/assets/main/ladmin/v3/captures/divider-name.png)
 
 Otherwise if you want to create a menu delimiter with a title, fill in the property `$name`
 

@@ -1,8 +1,8 @@
-![](https://github.com/hexters/assets/blob/main/ladmin/v2/captures/global-search.png?raw=true)
+![](https://raw.githubusercontent.com/hexters/assets/main/ladmin/v3/captures/search.png)
 
 Let's start by creating a new class named `ArticleSearch`
 ```bash
-$ php artisan module:make-search ArticleSearch --module=Blog
+php artisan module:make-search ArticleSearch --module=Blog
 ```
 
 Then the class will be saved as `Modules/Blog/Searches/ArticleSearch.php`, then `extends` the class into model class `Modules\Blog\Models\Article`, see example below.
