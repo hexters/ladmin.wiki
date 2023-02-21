@@ -11,7 +11,7 @@
 - [**#9 Broadcast Notification**](https://github.com/hexters/ladmin/wiki/Notification)
 - [**#10 Group Search**](https://github.com/hexters/ladmin/wiki/Group-Search)
 - [**#11 Flashing Message**](https://github.com/hexters/ladmin/wiki/Flashing-Message)
-- [**#12 Compiling Assets (ViteJs)**](https://github.com/hexters/ladmin/wiki/Compiling-Assets-(Laravel-Mix))
+- [**#12 Compiling Assets (ViteJs)**](https://github.com/hexters/ladmin/wiki/Compiling-Assets-(ViteJs))
 - [**#13 Ladmin Option**](https://github.com/hexters/ladmin/wiki/Ladmin-Option)
 - [**#14 Utility & Helpers**](https://github.com/hexters/ladmin/wiki/Utility-&-Helpers)
 - [**#15 Vendor Publish**](https://github.com/hexters/ladmin/wiki/Vendor-Publish)
