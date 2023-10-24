@@ -1,7 +1,7 @@
 This package is inspired by [nwidart/laravel-modules](https://github.com/nWidart/laravel-modules) with slight modifications to suit [hexters/ladmin](https://github.com/hexters/ladmin)
 
 ### Create Module
-Create new module and select preset `blade` option.
+Create new module and select preset `Laravel Blade` option.
 ```bash
 php artisan module:make Blog
 ```
