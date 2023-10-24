@@ -1,14 +1,9 @@
-Now L-Admin is supported with ViteJs and no longer uses Laravel Mix. You only need to install the Node.js module in your module directory and then run ViteJs as usual.
-
-Change directory to the module path:
+Make sure you have installed all package modules in all folders, if not you can run the command below.
 
 ```bash
-cd Modules/Blog
-```
 
-The default `package.json` file includes everything you need to get started. You may install the dependencies it references by running:
-```bash
-$ npm install
+php artisan module:npm --install
+
 ```
 
 # Running ViteJs
